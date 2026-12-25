@@ -26,7 +26,7 @@ public class WeirdAlgorithm{
 		BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
 		PrintWriter output = new PrintWriter(new BufferedOutputStream(System.out));
 
-		long n = Integer.parseInt(input.readLine().trim());
+		long n = Long.parseLong(input.readLine().trim());
 
 		output.println(weirdAlgorithm(n));
 		output.flush();
