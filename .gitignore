@@ -1,0 +1,6 @@
+#Ignore these
+
+./.DS_Store
+./solutions/c++/.DS_Store
+./solutions/.DS_Store
+./solutions/java/.DS_Store
